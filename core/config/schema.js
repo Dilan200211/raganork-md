@@ -33,6 +33,8 @@ const entries = {
     env: (raw) => (raw ? raw.split(",") : []),
   },
   GROUP_ACCESS: { type: "string", default: "", command: "enablegroup" },
+  EPHEMERAL_HOURS: { type: "string", default: "", command: "disappear" },
+  EPHEMERAL_CHATS: { type: "string", default: "", command: "disappear" },
   ALIASES: { type: "string", default: "" },
   ANTI_BOT: { type: "string", default: "" },
   ANTISPAM_COUNT: { type: "string", default: "6/10" },
@@ -87,6 +89,7 @@ const entries = {
   DATABASE_URL: { type: "string", scope: "global", external: true },
   SESSION: { type: "string", scope: "global", external: true },
   LOG_LEVEL: { type: "string", default: "warn", scope: "global", external: true },
+  HTTP_KEY: { type: "string", default: "", scope: "global" },
   RENDER_API_KEY: { type: "string", default: "", scope: "global", external: true },
 };
 
